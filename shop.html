@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop All Bags — Urban Bags</title>
+<meta name="description" content="Browse backpacks, handbags, shoulder bags, crossbody bags and totes. Filter by style, colour and price.">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/pages.css">
+</head>
+<body>
+<main id="main">
+<div class="container page"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><b>Shop</b></nav>
+  <h1 class="page-title" id="shopTitle">All Bags</h1>
+  <div id="chips" class="chips"></div>
+  <div class="shop-bar">
+    <button class="btn btn-ghost small" id="filterToggle">Filters ⚙</button>
+    <span id="resultCount" class="muted"></span>
+    <label class="sort">Sort:
+      <select id="sortSelect">
+        <option value="">Featured</option>
+        <option value="price_asc">Price: Low → High</option>
+        <option value="price_desc">Price: High → Low</option>
+        <option value="name">Name A–Z</option>
+      </select>
+    </label>
+  </div>
+  <div class="shop-layout">
+    <aside class="filters" id="filters">
+      <div class="f-head"><h3>Filters</h3><button class="link-btn" id="clearFilters">Clear all</button></div>
+      <fieldset><legend>Style</legend><div id="styleFilters"></div></fieldset>
+      <fieldset><legend>Colour</legend><div id="colorFilters" class="swatches"></div></fieldset>
+      <fieldset>
+        <legend>Price (Rs.)</legend>
+        <div class="price-row">
+          <input type="number" id="minPrice" placeholder="Min" min="0" aria-label="Minimum price">
+          <span>–</span>
+          <input type="number" id="maxPrice" placeholder="Max" min="0" aria-label="Maximum price">
+        </div>
+        <button class="btn btn-dark small full" id="applyPrice">Apply</button>
+      </fieldset>
+    </aside>
+    <div>
+      <div class="grid" id="productGrid"></div>
+      <p class="empty" id="emptyMsg" hidden>Koi bag nahi mila. Filters change karke dekhein.</p>
+    </div>
+  </div>
+</div>
+</main>
+<script src="/js/common.js"></script>
+<script src="/js/shop.js"></script>
+</body>
+</html>

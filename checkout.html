@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout — Urban Bags</title>
+<meta name="description" content="Complete your Urban Bags order.">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/pages.css">
+</head>
+<body>
+<main id="main">
+<div class="container page"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><a href="/cart">Cart</a><span>›</span><b>Checkout</b></nav>
+  <h1 class="page-title">Checkout</h1>
+  <div class="checkout-layout">
+    <form class="box" id="checkoutForm" novalidate>
+      <p class="notice" id="loginHint">Account hai? <a href="/login?next=/checkout"><b>Login karein</b></a> taake order history save ho. Guest checkout bhi chalta hai.</p>
+      <h3 style="margin-bottom:12px">Delivery details</h3>
+      <div class="two">
+        <label class="field">Full name<input name="name" required autocomplete="name"></label>
+        <label class="field">Phone<input name="phone" type="tel" required placeholder="03XX XXXXXXX" autocomplete="tel"></label>
+      </div>
+      <label class="field">Email (optional)<input name="email" type="email" autocomplete="email"></label>
+      <label class="field">Delivery address<textarea name="address" rows="2" required autocomplete="street-address"></textarea></label>
+      <label class="field">City<input name="city" required autocomplete="address-level2"></label>
+      <h3 style="margin:8px 0 12px">Payment</h3>
+      <div class="pay-opts">
+        <label><input type="radio" name="payment" value="cod" checked> 💵 Cash on Delivery</label>
+        <label><input type="radio" name="payment" value="easypaisa"> 📱 Easypaisa</label>
+        <label><input type="radio" name="payment" value="jazzcash"> 📱 JazzCash</label>
+        <label><input type="radio" name="payment" value="card"> 💳 Card</label>
+      </div>
+      <p class="muted" style="font-size:.82rem">Easypaisa / JazzCash / Card choose karne par hamari team payment ki details aapko bhejegi.</p>
+      <p class="form-err" id="coErr" role="alert"></p>
+      <button class="btn btn-primary full" id="placeBtn" type="submit">Place Order</button>
+    </form>
+    <aside class="box sum" id="sumBox"><p class="muted">Loading…</p></aside>
+  </div>
+</div>
+</main>
+<script src="/js/common.js"></script>
+<script src="/js/checkout.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product — Urban Bags</title>
+<meta name="description" content="Urban Bags product details.">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/pages.css">
+</head>
+<body>
+<main id="main">
+<div class="container page">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><a href="/shop">Shop</a><span>›</span><a id="crumbStyle" href="/shop">Bags</a><span>›</span><b id="crumbName">…</b></nav>
+  <div class="pd" id="pd"><p class="muted">Loading…</p></div>
+  <div id="pdMore">
+    <section class="block">
+      <h2>Customer Reviews</h2>
+      <div class="rev-layout">
+        <div id="revList"></div>
+        <form class="box" id="revForm">
+          <h3 style="margin-bottom:12px">Apna review likhein</h3>
+          <label class="field">Naam<input name="name" required maxlength="60"></label>
+          <label class="field">Aap kya karte hain? (optional)<input name="role" maxlength="60" placeholder="Student / Designer…"></label>
+          <label class="field">Rating<select name="rating"><option value="5">★★★★★</option><option value="4">★★★★☆</option><option value="3">★★★☆☆</option><option value="2">★★☆☆☆</option><option value="1">★☆☆☆☆</option></select></label>
+          <label class="field">Review<textarea name="text" rows="3" required minlength="5" maxlength="400"></textarea></label>
+          <p class="form-err" id="revMsg"></p>
+          <button class="btn btn-dark full" type="submit">Submit Review</button>
+        </form>
+      </div>
+    </section>
+    <section class="block" id="relBlock"><h2>You may also like</h2><div class="grid" id="relGrid"></div></section>
+  </div>
+</div>
+</main>
+<script src="/js/common.js"></script>
+<script src="/js/product.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin — Urban Bags</title>
+<meta name="description" content="Urban Bags store admin.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/pages.css">
+</head>
+<body>
+<main id="main">
+<div class="container page admin">
+  <h1 class="page-title">Admin Panel</h1>
+  <div id="adminLogin" class="box" style="max-width:420px" hidden>
+    <h3 style="margin-bottom:12px">Admin login</h3>
+    <p class="muted" style="font-size:.85rem;margin-bottom:12px">Password server start hone par terminal mein dikhaya jata hai (ya <code>.admin_password</code> file mein).</p>
+    <form id="adminLoginForm"><label class="field">Password<input name="password" type="password" required autocomplete="current-password"></label>
+    <p class="form-err" id="aErr" role="alert"></p><button class="btn btn-dark full" type="submit">Login</button></form>
+  </div>
+  <div id="adminPanel" hidden>
+    <div id="stats" class="stat-grid"></div>
+    <div class="tabs" style="max-width:520px;grid-template-columns:repeat(3,1fr)">
+      <button data-tab="tOrders" class="on">Orders</button><button data-tab="tProducts">Products</button><button data-tab="tMsgs">Messages</button></div>
+    <section class="atab" id="tOrders"><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Order</th><th>Customer</th><th>Address</th><th>Items</th><th>Total</th><th>Status</th></tr></thead><tbody id="ordersBody"></tbody></table></div></section>
+    <section class="atab" id="tProducts" hidden><div class="tbl-wrap"><table class="tbl"><thead><tr><th>ID</th><th>Product</th><th>Price (Rs.)</th><th>Stock</th><th></th></tr></thead><tbody id="productsBody"></tbody></table></div></section>
+    <section class="atab" id="tMsgs" hidden><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Date</th><th>From</th><th>Message</th></tr></thead><tbody id="msgsBody"></tbody></table></div></section>
+    <p style="margin-top:18px"><button class="btn btn-ghost small" id="adminLogout">Logout</button></p>
+  </div>
+</div>
+</main>
+<script src="/js/common.js"></script>
+<script src="/js/admin.js"></script>
+</body>
+</html>

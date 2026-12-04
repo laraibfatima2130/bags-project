@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us — Urban Bags</title>
+<meta name="description" content="Questions about an order or a bag? Get in touch with Urban Bags.">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/pages.css">
+</head>
+<body>
+<main id="main">
+<div class="container page"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><b>Contact</b></nav>
+  <h1 class="page-title">Contact Us</h1><p class="page-sub">Koi sawal ya masla? Hum 24 ghanton mein jawab dete hain.</p>
+  <div class="contact-layout">
+    <ul class="contact-list box">
+      <li><b>📧 Email</b>hello@urbanbags.pk</li>
+      <li><b>📞 Phone / WhatsApp</b>+92 300 0000000</li>
+      <li><b>🕙 Hours</b>Mon–Sat, 10am – 7pm</li>
+      <li><b>📍 Address</b>Urban Bags HQ, Multan, Pakistan</li>
+    </ul>
+    <form class="box" id="contactForm">
+      <div class="two"><label class="field">Naam<input name="name" required></label>
+      <label class="field">Phone (optional)<input name="phone" type="tel"></label></div>
+      <label class="field">Email<input name="email" type="email" required></label>
+      <label class="field">Message<textarea name="message" rows="5" required minlength="10"></textarea></label>
+      <p class="form-err" id="cErr" role="alert"></p><p class="form-ok" id="cOk" role="status"></p>
+      <button class="btn btn-primary full" type="submit">Send Message</button>
+    </form>
+  </div>
+</div>
+</main>
+<script src="/js/common.js"></script>
+<script src="/js/contact.js"></script>
+</body>
+</html>

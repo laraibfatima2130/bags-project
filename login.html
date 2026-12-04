@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login / Register — Urban Bags</title>
+<meta name="description" content="Login or create your Urban Bags account.">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/pages.css">
+</head>
+<body>
+<main id="main">
+<div class="container page"><div class="auth-wrap box">
+  <h1 class="page-title center" id="authTitle" style="font-size:1.6rem">Welcome back</h1>
+  <p class="page-sub center">Order history, wishlist aur tez checkout ke liye.</p>
+  <div class="tabs" role="tablist"><button type="button" data-tab="login" role="tab">Login</button><button type="button" data-tab="register" role="tab">Register</button></div>
+  <form id="loginForm">
+    <label class="field">Email<input name="email" type="email" required autocomplete="email"></label>
+    <label class="field">Password<input name="password" type="password" required autocomplete="current-password"></label>
+    <p class="form-err" role="alert"></p>
+    <button class="btn btn-primary full" type="submit">Login</button>
+  </form>
+  <form id="registerForm" hidden>
+    <label class="field">Full name<input name="name" required autocomplete="name"></label>
+    <label class="field">Email<input name="email" type="email" required autocomplete="email"></label>
+    <label class="field">Phone (optional)<input name="phone" type="tel" autocomplete="tel"></label>
+    <label class="field">Password (kam az kam 8 harf)<input name="password" type="password" required minlength="8" autocomplete="new-password"></label>
+    <p class="form-err" role="alert"></p>
+    <button class="btn btn-primary full" type="submit">Create Account</button>
+  </form>
+</div></div>
+</main>
+<script src="/js/common.js"></script>
+<script src="/js/login.js"></script>
+</body>
+</html>

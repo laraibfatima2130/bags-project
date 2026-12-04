@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Track Your Order — Urban Bags</title>
+<meta name="description" content="Check the status of your Urban Bags order.">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/pages.css">
+</head>
+<body>
+<main id="main">
+<div class="container page"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><b>Track Order</b></nav>
+  <div style="max-width:620px;margin:0 auto">
+  <h1 class="page-title">Track Your Order</h1>
+  <p class="page-sub">Order number aur checkout par diya gaya phone number likhein.</p>
+  <form class="box" id="trackForm">
+    <label class="field">Order number<input name="order_id" required inputmode="numeric" placeholder="e.g. 1024"></label>
+    <label class="field">Phone number<input name="phone" type="tel" required placeholder="03XX XXXXXXX"></label>
+    <p class="form-err" id="trackErr" role="alert"></p>
+    <button class="btn btn-primary full" type="submit">Track Order</button>
+  </form>
+  <div id="trackResult"></div></div>
+</div>
+</main>
+<script src="/js/common.js"></script>
+<script src="/js/track.js"></script>
+</body>
+</html>
